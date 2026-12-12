@@ -59,8 +59,14 @@ A modern, responsive educational institution website.
 
 ---
 
-
-
 <p align="center">
   <i>Always learning, always building.</i>
 </p>
+
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Apsana7&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
+
