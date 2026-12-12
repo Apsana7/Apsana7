@@ -18,29 +18,48 @@
 - 🚀 Passionate about learning new technologies and building real-world projects.
 - 📍 Based in Nepal.
 
-### 🛠️ Tech Stack
 
-**Frontend**
-- React.js
-- Next.js
-- TypeScript
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
+## 🛠️ Tech Stack
 
-**Backend**
-- NestJS
-- Node.js
-- REST APIs
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+</p>
 
-**Tools & Design**
-- Git
-- GitHub
-- Figma
-- VS Code
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express" />
+</p>
+
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
+
+### Tools & Design
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
+</p>
 
 ---
+
+## 🚀 Featured Projects
+
+### 1. Hospital Management System
+A web-based hospital management system with doctor management, appointments and administrative features.
+
+### 2. Dynamic CMS
+A content management system for managing website content through an administrative dashboard.
+
+### 3. Resort Website
+A dynamic resort website integrated with a content management system.
+
+### 4. School Website
+A modern, responsive educational institution website.
+
+---
+
+
 
 <p align="center">
   <i>Always learning, always building.</i>
