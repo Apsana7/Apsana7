@@ -40,17 +40,6 @@
 - Figma
 - VS Code
 
-### 🚀 Featured Projects
-
-- Add your best frontend project here.
-- Add your best full stack project here.
-- Add your best CMS project here.
-
-### 📫 Connect With Me
-
-- GitHub: https://github.com/Apsana7
-- LinkedIn: Add your LinkedIn URL here
-
 ---
 
 <p align="center">
